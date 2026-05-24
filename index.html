@@ -1,0 +1,111 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .done { text-decoration: line-through; opacity: 0.5; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+
+  <input id="new-task" type="text" placeholder="Нове завдання">
+  <button id="add-btn">Додати</button>
+  <button id="clear-btn">Видалити виконані</button>
+
+  <ul id="task-list">
+    <li class="task">Купити каву</li>
+    <li class="task">Написати код</li>
+    <li class="task">Погуляти</li>
+  </ul>
+
+  <script src="main.js"></script>
+</body>
+</html> -->
+<!doctype html>
+<html>
+  <head>
+    <!-- <style>
+    body { font-family: sans-serif; padding: 20px; }
+    .filters { margin-bottom: 20px; display: flex; gap: 10px; }
+    .products { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { border: 1px solid #ddd; padding: 15px; border-radius: 8px; }
+    .card.hidden { display: none; }
+    .card h3 { margin: 0 0 10px; }
+    .card p { margin: 5px 0; }
+    .out-of-stock { opacity: 0.4; }
+    button.active { background: blue; color: white; }
+  </style> -->
+    <link rel="stylesheet" href="./style.css" />
+    <!-- <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" /> -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+  </head>
+  <body>
+    <!-- 
+  <input id="search" type="text" placeholder="Пошук товару...">
+  
+  <div class="filters">
+    <button class="filter-btn active" data-category="all">Всі</button>
+    <button class="filter-btn" data-category="tech">Техніка</button>
+    <button class="filter-btn" data-category="clothes">Одяг</button>
+    <button class="filter-btn" data-category="sport">Спорт</button>
+  </div>
+  <div class="loader">Loader</div> -->
+    <!-- <div class="products" id="products"></div>  -->
+
+    <!-- <button id="load-btn">Завантажити пости</button>
+  <p id="loading" style="display:none">Завантаження...</p>
+  <div id="posts-container"></div> -->
+    <!-- 
+    <section class="hero">
+      <div class="parallax-bg"></div>
+      <h1 class="hero-title">Заголовок сайту</h1>
+      <p class="hero-subtitle">Підзаголовок</p>
+    </section>
+    <section class="cards">
+      <div class="card" data-aos="fade-up" data-aos-delay="0">Картка 1</div>
+      <div class="card" data-aos="fade-up" data-aos-delay="150">Картка 2</div>
+      <div class="card" data-aos="fade-up" data-aos-delay="300">Картка 3</div>
+    </section>
+
+    <section class="accordion">
+      <div class="accordion-item">
+        <h3>text1</h3>
+        <p class="under">undertext1</p>
+      </div>
+      <div class="accordion-item">
+        <h3>text2</h3>
+        <p class="under">undertext2</p>
+      </div>
+      <div class="accordion-item">
+        <h3>text3</h3>
+        <p class="under">undertext3</p>
+      </div>
+    </section> -->
+
+    <!-- <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script> -->
+    <!-- <script>
+      AOS.init(); // ініціалізація
+    </script> -->
+    <section class="swiperBlock">
+      <div class="swiper">
+        <div class="swiper-wrapper"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+        <div class="custom-pagination"></div>
+      </div>
+      <div class="content">
+        <div class="content-text">
+          <h3 class="slide-title"></h3>
+          <p class="slide-category"></p>
+          <p class="slide-desc"></p>
+        </div>
+      </div>
+      <div class="my-pagination"></div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

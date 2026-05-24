@@ -1,0 +1,173 @@
+/* .box {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: anim;
+}
+
+@keyframes anim {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  50% {
+    opacity: 0.5;
+    transform: translateY(15px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+} */
+
+/* .filter-btn {
+  border: 1px solid green;
+  background-color: #07ca24;
+  font-size: 16px;
+  transform: translateY(0);
+  transition:
+    background 0.3s ease,
+    translate 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.filter-btn.active {
+  border: 1px solid rgb(83, 113, 5);
+  background-color: #a0ca07;
+}
+.filter-btn.active:hover {
+  border: 1px solid rgb(83, 113, 5);
+  background-color: #a0ca07;
+  box-shadow: 0 2px 4px 0 rgb(0, 0, 0, 1);
+}
+.filter-btn:hover {
+  border: 1px solid rgb(83, 113, 5);
+  background-color: #a0ca07;
+  transform: translateY(-3px);
+  box-shadow: 0 2px 4px 0;
+}
+.products {
+  height: 450px;
+  flex-wrap: wrap;
+  overflow: hidden;
+  padding: 15px;
+}
+
+.card {
+  transform: scale(1) translateY(475px);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  color: #000;
+  border: 1px solid #000;
+  width: 200px;
+  height: 70px;
+}
+.card.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+.card:hover {
+  transform: scale(1.1);
+  transform: translateY(-10px);
+  box-shadow: 0 2px 4px 0;
+}
+.loader {
+  display: inline-block;
+  animation: infi 1s linear infinite;
+}
+
+@keyframes infi {
+  0% {
+    transform: rotate(0);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+} */
+
+/* .bubble {
+  position: fixed;
+  bottom: -50px;
+  border-radius: 50%;
+  background-color: rgb(0, 0, 0, 0.1);
+  animation: float linear forwards;
+  pointer-events: none;
+}
+@keyframes float {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  25% {
+    transform: translate(var(--x1), -25vh);
+  }
+  75% {
+    transform: translate(var(--x2), -75vh);
+  }
+  100% {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+} */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+.parallax-bg {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 130%;
+  background-image: url(./news_img_mobile.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  z-index: -1;
+}
+
+.accordion {
+  display: block;
+}
+.accordion-item {
+  position: relative;
+  overflow: hidden;
+
+  pointer-events: all;
+}
+.accordion-item h3 {
+  font-size: 16px;
+  pointer-events: all;
+  cursor: pointer;
+}
+.accordion-item p {
+  color: black;
+  margin: 0;
+  pointer-events: all;
+  max-height: 0;
+  transition: max-height 0.3s ease;
+}
+.accordion-item p.active {
+  max-height: 200px;
+}
+.swiperBlock {
+  display: flex;
+  flex-direction: row;
+}
+.custom-pagination button {
+  background-color: black;
+}
+.my-pagination {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  gap: 10px;
+}
+
+.my-pagination button {
+  color: #000 !important;
+  background: #eee !important;
+  padding: 8px 16px;
+  border: none;
+  cursor: pointer;
+}
